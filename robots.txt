@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://touwacanpany.github.io/touwaerio-official/sitemap.xml
